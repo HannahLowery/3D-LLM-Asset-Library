@@ -1,0 +1,75 @@
+{
+	"backtrace" : 0,
+	"backtraceGraph" : 
+	{
+		"commands" : [],
+		"files" : 
+		[
+			"/Users/hannahlowery/CodingProjects/3DAssetLibrary/AssetLibrary/CMakeLists.txt"
+		],
+		"nodes" : 
+		[
+			{
+				"file" : 0
+			}
+		]
+	},
+	"dependencies" : 
+	[
+		{
+			"id" : "AssetEngine_autogen_timestamp_deps::@4631f6545b4e0f59bdd2"
+		}
+	],
+	"folder" : 
+	{
+		"name" : "QtInternalTargets"
+	},
+	"id" : "AssetEngine_autogen::@4631f6545b4e0f59bdd2",
+	"isGeneratorProvided" : true,
+	"name" : "AssetEngine_autogen",
+	"paths" : 
+	{
+		"build" : "AssetEngine",
+		"source" : "/Users/hannahlowery/CodingProjects/3DAssetLibrary/AssetLibrary"
+	},
+	"sourceGroups" : 
+	[
+		{
+			"name" : "",
+			"sourceIndexes" : 
+			[
+				0
+			]
+		},
+		{
+			"name" : "CMake Rules",
+			"sourceIndexes" : 
+			[
+				1,
+				2
+			]
+		}
+	],
+	"sources" : 
+	[
+		{
+			"backtrace" : 0,
+			"isGenerated" : true,
+			"path" : "/Users/hannahlowery/CodingProjects/3DAssetLibrary/builds/Qt-6.12.0-macos-x86_64-arm64/Debug/AssetEngine/CMakeFiles/AssetEngine_autogen",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 0,
+			"isGenerated" : true,
+			"path" : "/Users/hannahlowery/CodingProjects/3DAssetLibrary/builds/Qt-6.12.0-macos-x86_64-arm64/Debug/AssetEngine/CMakeFiles/AssetEngine_autogen.rule",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 0,
+			"isGenerated" : true,
+			"path" : "/Users/hannahlowery/CodingProjects/3DAssetLibrary/builds/Qt-6.12.0-macos-x86_64-arm64/Debug/AssetEngine/AssetEngine_autogen/timestamp.rule",
+			"sourceGroupIndex" : 1
+		}
+	],
+	"type" : "UTILITY"
+}

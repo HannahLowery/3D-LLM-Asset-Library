@@ -1,0 +1,18 @@
+AssetEngine_autogen/timestamp: \
+	/Users/hannahlowery/CodingProjects/3DAssetLibrary/AssetLibrary/CMakeLists.txt \
+	/Users/hannahlowery/CodingProjects/3DAssetLibrary/AssetLibrary/src/Camera.cpp \
+	/Users/hannahlowery/CodingProjects/3DAssetLibrary/AssetLibrary/src/EBO.cpp \
+	/Users/hannahlowery/CodingProjects/3DAssetLibrary/AssetLibrary/src/Gizmos.cpp \
+	/Users/hannahlowery/CodingProjects/3DAssetLibrary/AssetLibrary/src/Mesh.cpp \
+	/Users/hannahlowery/CodingProjects/3DAssetLibrary/AssetLibrary/src/Model.cpp \
+	/Users/hannahlowery/CodingProjects/3DAssetLibrary/AssetLibrary/src/Texture.cpp \
+	/Users/hannahlowery/CodingProjects/3DAssetLibrary/AssetLibrary/src/VAO.cpp \
+	/Users/hannahlowery/CodingProjects/3DAssetLibrary/AssetLibrary/src/VBO.cpp \
+	/Users/hannahlowery/CodingProjects/3DAssetLibrary/AssetLibrary/src/glad.c \
+	/Users/hannahlowery/CodingProjects/3DAssetLibrary/AssetLibrary/src/shaderClass.cpp \
+	/Users/hannahlowery/CodingProjects/3DAssetLibrary/AssetLibrary/src/stb.cpp \
+	/opt/homebrew/lib/cmake/assimp-6.0/assimpConfig.cmake \
+	/opt/homebrew/lib/cmake/assimp-6.0/assimpConfigVersion.cmake \
+	/opt/homebrew/lib/cmake/assimp-6.0/assimpTargets-release.cmake \
+	/opt/homebrew/lib/cmake/assimp-6.0/assimpTargets.cmake \
+	/Users/hannahlowery/Qt/Tools/CMake/CMake.app/Contents/bin/cmake

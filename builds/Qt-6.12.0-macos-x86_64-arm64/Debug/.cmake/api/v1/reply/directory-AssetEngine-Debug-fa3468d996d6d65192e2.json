@@ -1,0 +1,14 @@
+{
+	"backtraceGraph" : 
+	{
+		"commands" : [],
+		"files" : [],
+		"nodes" : []
+	},
+	"installers" : [],
+	"paths" : 
+	{
+		"build" : "AssetEngine",
+		"source" : "/Users/hannahlowery/CodingProjects/3DAssetLibrary/AssetLibrary"
+	}
+}

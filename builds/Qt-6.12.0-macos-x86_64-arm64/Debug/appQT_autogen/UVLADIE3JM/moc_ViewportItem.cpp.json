@@ -1,0 +1,539 @@
+{
+    "classes": [
+        {
+            "classInfos": [
+                {
+                    "name": "QML.Element",
+                    "value": "Viewport"
+                }
+            ],
+            "className": "ViewportItem",
+            "enums": [
+                {
+                    "isClass": false,
+                    "isFlag": false,
+                    "lineNumber": 48,
+                    "name": "Tool",
+                    "values": [
+                        "Rotate",
+                        "Move",
+                        "Annotate",
+                        "Fly"
+                    ]
+                },
+                {
+                    "isClass": false,
+                    "isFlag": false,
+                    "lineNumber": 50,
+                    "name": "LightType",
+                    "values": [
+                        "PointLight",
+                        "DirectionalLight",
+                        "SpotLight"
+                    ]
+                }
+            ],
+            "lineNumber": 17,
+            "methods": [
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "file",
+                            "type": "QUrl"
+                        },
+                        {
+                            "name": "textures",
+                            "type": "QVariantList"
+                        }
+                    ],
+                    "index": 11,
+                    "lineNumber": 58,
+                    "name": "loadModel",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "file",
+                            "type": "QUrl"
+                        }
+                    ],
+                    "index": 12,
+                    "isCloned": true,
+                    "lineNumber": 58,
+                    "name": "loadModel",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 13,
+                    "lineNumber": 59,
+                    "name": "loadDefaultMesh",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "type",
+                            "type": "QString"
+                        },
+                        {
+                            "name": "file",
+                            "type": "QUrl"
+                        }
+                    ],
+                    "index": 14,
+                    "lineNumber": 60,
+                    "name": "setTexture",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 15,
+                    "lineNumber": 61,
+                    "name": "resetCamera",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "items",
+                            "type": "QVariantList"
+                        }
+                    ],
+                    "index": 16,
+                    "lineNumber": 63,
+                    "name": "setOutfit",
+                    "returnType": "void"
+                }
+            ],
+            "object": true,
+            "properties": [
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 0,
+                    "lineNumber": 22,
+                    "name": "tool",
+                    "notify": "toolChanged",
+                    "override": false,
+                    "read": "tool",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "Tool",
+                    "user": false,
+                    "virtual": false,
+                    "write": "setTool"
+                },
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 1,
+                    "lineNumber": 23,
+                    "name": "showGizmos",
+                    "notify": "showGizmosChanged",
+                    "override": false,
+                    "read": "showGizmos",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "bool",
+                    "user": false,
+                    "virtual": false,
+                    "write": "setShowGizmos"
+                },
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 2,
+                    "lineNumber": 24,
+                    "name": "materialPreview",
+                    "notify": "materialPreviewChanged",
+                    "override": false,
+                    "read": "materialPreview",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "bool",
+                    "user": false,
+                    "virtual": false,
+                    "write": "setMaterialPreview"
+                },
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 3,
+                    "lineNumber": 26,
+                    "name": "showCharacter",
+                    "notify": "showCharacterChanged",
+                    "override": false,
+                    "read": "showCharacter",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "bool",
+                    "user": false,
+                    "virtual": false,
+                    "write": "setShowCharacter"
+                },
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 4,
+                    "lineNumber": 28,
+                    "name": "cameraPosition",
+                    "notify": "cameraChanged",
+                    "override": false,
+                    "read": "cameraPosition",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "QVector3D",
+                    "user": false,
+                    "virtual": false,
+                    "write": "setCameraPosition"
+                },
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 5,
+                    "lineNumber": 29,
+                    "name": "fieldOfView",
+                    "notify": "cameraChanged",
+                    "override": false,
+                    "read": "fieldOfView",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "qreal",
+                    "user": false,
+                    "virtual": false,
+                    "write": "setFieldOfView"
+                },
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 6,
+                    "lineNumber": 30,
+                    "name": "nearPlane",
+                    "notify": "cameraChanged",
+                    "override": false,
+                    "read": "nearPlane",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "qreal",
+                    "user": false,
+                    "virtual": false,
+                    "write": "setNearPlane"
+                },
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 7,
+                    "lineNumber": 31,
+                    "name": "farPlane",
+                    "notify": "cameraChanged",
+                    "override": false,
+                    "read": "farPlane",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "qreal",
+                    "user": false,
+                    "virtual": false,
+                    "write": "setFarPlane"
+                },
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 8,
+                    "lineNumber": 32,
+                    "name": "cameraSpeed",
+                    "notify": "cameraChanged",
+                    "override": false,
+                    "read": "cameraSpeed",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "qreal",
+                    "user": false,
+                    "virtual": false,
+                    "write": "setCameraSpeed"
+                },
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 9,
+                    "lineNumber": 34,
+                    "name": "lightType",
+                    "notify": "lightChanged",
+                    "override": false,
+                    "read": "lightType",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "LightType",
+                    "user": false,
+                    "virtual": false,
+                    "write": "setLightType"
+                },
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 10,
+                    "lineNumber": 35,
+                    "name": "lightPosition",
+                    "notify": "lightChanged",
+                    "override": false,
+                    "read": "lightPosition",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "QVector3D",
+                    "user": false,
+                    "virtual": false,
+                    "write": "setLightPosition"
+                },
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 11,
+                    "lineNumber": 36,
+                    "name": "lightColor",
+                    "notify": "lightChanged",
+                    "override": false,
+                    "read": "lightColor",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "QColor",
+                    "user": false,
+                    "virtual": false,
+                    "write": "setLightColor"
+                },
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 12,
+                    "lineNumber": 37,
+                    "name": "lightIntensity",
+                    "notify": "lightChanged",
+                    "override": false,
+                    "read": "lightIntensity",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "qreal",
+                    "user": false,
+                    "virtual": false,
+                    "write": "setLightIntensity"
+                },
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 13,
+                    "lineNumber": 38,
+                    "name": "ambientStrength",
+                    "notify": "lightChanged",
+                    "override": false,
+                    "read": "ambientStrength",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "qreal",
+                    "user": false,
+                    "virtual": false,
+                    "write": "setAmbientStrength"
+                },
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 14,
+                    "lineNumber": 40,
+                    "name": "modelName",
+                    "notify": "modelNameChanged",
+                    "override": false,
+                    "read": "modelName",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "QString",
+                    "user": false,
+                    "virtual": false
+                },
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 15,
+                    "lineNumber": 41,
+                    "name": "loading",
+                    "notify": "loadingChanged",
+                    "override": false,
+                    "read": "loading",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "bool",
+                    "user": false,
+                    "virtual": false
+                },
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 16,
+                    "lineNumber": 43,
+                    "name": "attireRects",
+                    "notify": "attireRectsChanged",
+                    "override": false,
+                    "read": "attireRects",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "QVariantList",
+                    "user": false,
+                    "virtual": false
+                },
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 17,
+                    "lineNumber": 45,
+                    "name": "characterRect",
+                    "notify": "attireRectsChanged",
+                    "override": false,
+                    "read": "characterRect",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "QVariantMap",
+                    "user": false,
+                    "virtual": false
+                }
+            ],
+            "qualifiedClassName": "ViewportItem",
+            "signals": [
+                {
+                    "access": "public",
+                    "index": 0,
+                    "lineNumber": 102,
+                    "name": "toolChanged",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 1,
+                    "lineNumber": 103,
+                    "name": "showGizmosChanged",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 2,
+                    "lineNumber": 104,
+                    "name": "materialPreviewChanged",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 3,
+                    "lineNumber": 105,
+                    "name": "showCharacterChanged",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 4,
+                    "lineNumber": 106,
+                    "name": "cameraChanged",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 5,
+                    "lineNumber": 107,
+                    "name": "lightChanged",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 6,
+                    "lineNumber": 108,
+                    "name": "modelNameChanged",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 7,
+                    "lineNumber": 109,
+                    "name": "loadingChanged",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 8,
+                    "lineNumber": 110,
+                    "name": "attireRectsChanged",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "name",
+                            "type": "QString"
+                        }
+                    ],
+                    "index": 9,
+                    "lineNumber": 111,
+                    "name": "modelLoaded",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "message",
+                            "type": "QString"
+                        }
+                    ],
+                    "index": 10,
+                    "lineNumber": 112,
+                    "name": "loadFailed",
+                    "returnType": "void"
+                }
+            ],
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "QQuickFramebufferObject"
+                }
+            ]
+        }
+    ],
+    "inputFile": "ViewportItem.h",
+    "outputRevision": 69
+}

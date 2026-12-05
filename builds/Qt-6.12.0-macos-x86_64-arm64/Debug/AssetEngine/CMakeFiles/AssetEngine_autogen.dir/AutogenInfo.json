@@ -1,0 +1,136 @@
+{
+	"BUILD_DIR" : "/Users/hannahlowery/CodingProjects/3DAssetLibrary/builds/Qt-6.12.0-macos-x86_64-arm64/Debug/AssetEngine/AssetEngine_autogen",
+	"CMAKE_BINARY_DIR" : "/Users/hannahlowery/CodingProjects/3DAssetLibrary/builds/Qt-6.12.0-macos-x86_64-arm64/Debug",
+	"CMAKE_CURRENT_BINARY_DIR" : "/Users/hannahlowery/CodingProjects/3DAssetLibrary/builds/Qt-6.12.0-macos-x86_64-arm64/Debug/AssetEngine",
+	"CMAKE_CURRENT_SOURCE_DIR" : "/Users/hannahlowery/CodingProjects/3DAssetLibrary/AssetLibrary",
+	"CMAKE_EXECUTABLE" : "/Users/hannahlowery/Qt/Tools/CMake/CMake.app/Contents/bin/cmake",
+	"CMAKE_LIST_FILES" : 
+	[
+		"/Users/hannahlowery/CodingProjects/3DAssetLibrary/AssetLibrary/CMakeLists.txt",
+		"/opt/homebrew/lib/cmake/assimp-6.0/assimpConfigVersion.cmake",
+		"/opt/homebrew/lib/cmake/assimp-6.0/assimpConfig.cmake",
+		"/opt/homebrew/lib/cmake/assimp-6.0/assimpTargets.cmake",
+		"/opt/homebrew/lib/cmake/assimp-6.0/assimpTargets-release.cmake"
+	],
+	"CMAKE_SOURCE_DIR" : "/Users/hannahlowery/CodingProjects/3DAssetLibrary/QT",
+	"CROSS_CONFIG" : false,
+	"DEP_FILE" : "/Users/hannahlowery/CodingProjects/3DAssetLibrary/builds/Qt-6.12.0-macos-x86_64-arm64/Debug/AssetEngine/AssetEngine_autogen/deps",
+	"DEP_FILE_RULE_NAME" : "AssetEngine_autogen/timestamp",
+	"HEADERS" : [],
+	"HEADER_EXTENSIONS" : [ "h", "hh", "h++", "hm", "hpp", "hxx", "in", "txx" ],
+	"INCLUDE_DIR" : "/Users/hannahlowery/CodingProjects/3DAssetLibrary/builds/Qt-6.12.0-macos-x86_64-arm64/Debug/AssetEngine/AssetEngine_autogen/include",
+	"MOC_COMPILATION_FILE" : "/Users/hannahlowery/CodingProjects/3DAssetLibrary/builds/Qt-6.12.0-macos-x86_64-arm64/Debug/AssetEngine/AssetEngine_autogen/mocs_compilation.cpp",
+	"MOC_DEFINITIONS" : [ "GLM_ENABLE_EXPERIMENTAL" ],
+	"MOC_DEPEND_FILTERS" : 
+	[
+		[
+			"Q_PLUGIN_METADATA",
+			"[\n][ \t]*Q_PLUGIN_METADATA[ \t]*\\([^\\)]*FILE[ \t]*\"([^\"]+)\""
+		]
+	],
+	"MOC_INCLUDES" : 
+	[
+		"/Users/hannahlowery/CodingProjects/3DAssetLibrary/AssetLibrary/libraries/include",
+		"/Users/hannahlowery/CodingProjects/3DAssetLibrary/AssetLibrary/Header",
+		"/opt/homebrew/include",
+		"/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.2.sdk/usr/include/c++/v1",
+		"/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/21/include",
+		"/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.2.sdk/usr/include",
+		"/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/include"
+	],
+	"MOC_MACRO_NAMES" : 
+	[
+		"Q_OBJECT",
+		"Q_GADGET",
+		"Q_NAMESPACE",
+		"Q_NAMESPACE_EXPORT",
+		"Q_GADGET_EXPORT",
+		"Q_ENUM_NS"
+	],
+	"MOC_OPTIONS" : [],
+	"MOC_PATH_PREFIX" : false,
+	"MOC_PREDEFS_CMD" : 
+	[
+		"/usr/bin/clang++",
+		"-std=gnu++17",
+		"-dM",
+		"-E",
+		"-c",
+		"/Users/hannahlowery/Qt/Tools/CMake/CMake.app/Contents/share/cmake-3.30/Modules/CMakeCXXCompilerABI.cpp"
+	],
+	"MOC_PREDEFS_FILE" : "/Users/hannahlowery/CodingProjects/3DAssetLibrary/builds/Qt-6.12.0-macos-x86_64-arm64/Debug/AssetEngine/AssetEngine_autogen/moc_predefs.h",
+	"MOC_RELAXED_MODE" : false,
+	"MOC_SKIP" : [],
+	"MULTI_CONFIG" : false,
+	"PARALLEL" : 8,
+	"PARSE_CACHE_FILE" : "/Users/hannahlowery/CodingProjects/3DAssetLibrary/builds/Qt-6.12.0-macos-x86_64-arm64/Debug/AssetEngine/CMakeFiles/AssetEngine_autogen.dir/ParseCache.txt",
+	"QT_MOC_EXECUTABLE" : "/Users/hannahlowery/Qt/6.12.0/macos/libexec/moc",
+	"QT_UIC_EXECUTABLE" : "",
+	"QT_VERSION_MAJOR" : 6,
+	"QT_VERSION_MINOR" : 12,
+	"SETTINGS_FILE" : "/Users/hannahlowery/CodingProjects/3DAssetLibrary/builds/Qt-6.12.0-macos-x86_64-arm64/Debug/AssetEngine/CMakeFiles/AssetEngine_autogen.dir/AutogenUsed.txt",
+	"SOURCES" : 
+	[
+		[
+			"/Users/hannahlowery/CodingProjects/3DAssetLibrary/AssetLibrary/src/Camera.cpp",
+			"MU",
+			null
+		],
+		[
+			"/Users/hannahlowery/CodingProjects/3DAssetLibrary/AssetLibrary/src/EBO.cpp",
+			"MU",
+			null
+		],
+		[
+			"/Users/hannahlowery/CodingProjects/3DAssetLibrary/AssetLibrary/src/Gizmos.cpp",
+			"MU",
+			null
+		],
+		[
+			"/Users/hannahlowery/CodingProjects/3DAssetLibrary/AssetLibrary/src/Mesh.cpp",
+			"MU",
+			null
+		],
+		[
+			"/Users/hannahlowery/CodingProjects/3DAssetLibrary/AssetLibrary/src/Model.cpp",
+			"MU",
+			null
+		],
+		[
+			"/Users/hannahlowery/CodingProjects/3DAssetLibrary/AssetLibrary/src/Texture.cpp",
+			"MU",
+			null
+		],
+		[
+			"/Users/hannahlowery/CodingProjects/3DAssetLibrary/AssetLibrary/src/VAO.cpp",
+			"MU",
+			null
+		],
+		[
+			"/Users/hannahlowery/CodingProjects/3DAssetLibrary/AssetLibrary/src/VBO.cpp",
+			"MU",
+			null
+		],
+		[
+			"/Users/hannahlowery/CodingProjects/3DAssetLibrary/AssetLibrary/src/glad.c",
+			"MU",
+			null
+		],
+		[
+			"/Users/hannahlowery/CodingProjects/3DAssetLibrary/AssetLibrary/src/shaderClass.cpp",
+			"MU",
+			null
+		],
+		[
+			"/Users/hannahlowery/CodingProjects/3DAssetLibrary/AssetLibrary/src/stb.cpp",
+			"MU",
+			null
+		]
+	],
+	"UIC_OPTIONS" : [],
+	"UIC_SEARCH_PATHS" : [],
+	"UIC_SKIP" : [],
+	"UIC_UI_FILES" : [],
+	"USE_BETTER_GRAPH" : true,
+	"VERBOSITY" : 0
+}

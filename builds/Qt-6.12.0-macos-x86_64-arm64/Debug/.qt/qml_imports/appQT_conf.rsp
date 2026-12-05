@@ -1,0 +1,15 @@
+-rootPath
+/Users/hannahlowery/CodingProjects/3DAssetLibrary/QT
+-cmake-output
+-output-file
+/Users/hannahlowery/CodingProjects/3DAssetLibrary/builds/Qt-6.12.0-macos-x86_64-arm64/Debug/.qt/qml_imports/appQT_conf.cmake
+-importPath
+/Users/hannahlowery/CodingProjects/3DAssetLibrary/builds/Qt-6.12.0-macos-x86_64-arm64/Debug
+-importPath
+/Users/hannahlowery/CodingProjects/3DAssetLibrary/builds/Qt-6.12.0-macos-x86_64-arm64/Debug/QT
+-importPath
+/Users/hannahlowery/Qt/6.12.0/macos/qml
+-qrcFiles
+/Users/hannahlowery/CodingProjects/3DAssetLibrary/builds/Qt-6.12.0-macos-x86_64-arm64/Debug/.qt/rcc/qmake_QT.qrc
+/Users/hannahlowery/CodingProjects/3DAssetLibrary/builds/Qt-6.12.0-macos-x86_64-arm64/Debug/.qt/rcc/appQT_raw_qml_0.qrc
+/Users/hannahlowery/CodingProjects/3DAssetLibrary/builds/Qt-6.12.0-macos-x86_64-arm64/Debug/.qt/rcc/shaders.qrc

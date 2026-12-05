@@ -1,0 +1,229 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2400" height="1580" viewBox="0 0 2400 1580">
+<rect width="2400" height="2400" fill="#ffffff"/>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrowStart" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker></defs>
+<rect width="2400" height="1580" fill="#ffffff"/>
+<text x="40" y="62" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="38" font-weight="bold" fill="#1f2933" text-anchor="start">3D Asset Library: technical architecture</text>
+<text x="40" y="100" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="19" font-weight="normal" fill="#52606d" text-anchor="start">A Qt/OpenGL desktop app, a local FastAPI backend, PostgreSQL storage, an LLM closet agent on OpenRouter, and a Blender add-on. Everything runs on 127.0.0.1 except the LLM call.</text>
+<rect x="40" y="130" width="700" height="740" rx="18" fill="#eef4ff" stroke="#3b6fd8" stroke-width="2" stroke-dasharray="0"/>
+<text x="64" y="168" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="22" font-weight="bold" fill="#3b6fd8" text-anchor="start">Desktop app · Qt 6.12, QML + C++  (QT/)</text>
+<rect x="800" y="130" width="860" height="740" rx="18" fill="#ecf8f1" stroke="#2f9461" stroke-width="2" stroke-dasharray="0"/>
+<text x="824" y="168" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="22" font-weight="bold" fill="#2f9461" text-anchor="start">Local backend · FastAPI + uvicorn on 127.0.0.1:8765  (Backend_py/)</text>
+<rect x="1720" y="130" width="640" height="740" rx="18" fill="#fff5ea" stroke="#d27a1e" stroke-width="2" stroke-dasharray="0"/>
+<text x="1744" y="168" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="22" font-weight="bold" fill="#d27a1e" text-anchor="start">Outside the app</text>
+<rect x="70" y="190" width="640" height="175" rx="12" fill="#ffffff" stroke="#3b6fd8" stroke-width="2"/>
+<text x="88" y="222" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="20" font-weight="bold" fill="#1f2933" text-anchor="start">QML interface</text>
+<text x="88" y="255" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#3b6fd8" text-anchor="start">•</text>
+<text x="104" y="255" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="16" font-weight="normal" fill="#1f2933" text-anchor="start">ChatPanel: typed commands (“put on the red striped shirt”)</text>
+<text x="88" y="278" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#3b6fd8" text-anchor="start">•</text>
+<text x="104" y="278" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="16" font-weight="normal" fill="#1f2933" text-anchor="start">AnnotationLayer: draw on the character (sketch → clothes)</text>
+<text x="88" y="301" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#3b6fd8" text-anchor="start">•</text>
+<text x="104" y="301" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="16" font-weight="normal" fill="#1f2933" text-anchor="start">ClosetPanel, Upload / Edit / Export / Settings dialogs</text>
+<rect x="70" y="395" width="310" height="140" rx="12" fill="#ffffff" stroke="#3b6fd8" stroke-width="2"/>
+<text x="88" y="427" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="20" font-weight="bold" fill="#1f2933" text-anchor="start">AssetStore</text>
+<text x="88" y="460" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="16" font-weight="normal" fill="#1f2933" text-anchor="start">Model + category list, current</text>
+<text x="88" y="483" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="16" font-weight="normal" fill="#1f2933" text-anchor="start">character, selected clothes</text>
+<rect x="400" y="395" width="310" height="140" rx="12" fill="#ffffff" stroke="#3b6fd8" stroke-width="2"/>
+<text x="418" y="427" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="20" font-weight="bold" fill="#1f2933" text-anchor="start">BackendClient</text>
+<text x="418" y="460" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="16" font-weight="normal" fill="#1f2933" text-anchor="start">Starts the backend (QProcess:</text>
+<text x="418" y="483" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="16" font-weight="normal" fill="#1f2933" text-anchor="start">.venv/bin/python main.py); all</text>
+<text x="418" y="506" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="16" font-weight="normal" fill="#1f2933" text-anchor="start">HTTP calls</text>
+<rect x="70" y="565" width="640" height="120" rx="12" fill="#ffffff" stroke="#3b6fd8" stroke-width="2"/>
+<text x="88" y="597" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="19" font-weight="bold" fill="#1f2933" text-anchor="start">ViewportItem → SceneRenderer → AssetEngine</text>
+<text x="88" y="630" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="16" font-weight="normal" fill="#1f2933" text-anchor="start">AssetLibrary/ static lib: OpenGL 4.1 core, glad, GLM, Assimp loading,</text>
+<text x="88" y="653" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="16" font-weight="normal" fill="#1f2933" text-anchor="start">embedded shaders, camera, gizmos</text>
+<rect x="70" y="715" width="310" height="135" rx="12" fill="#ffffff" stroke="#3b6fd8" stroke-width="2"/>
+<text x="88" y="747" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="20" font-weight="bold" fill="#1f2933" text-anchor="start">ModelExporter</text>
+<text x="88" y="780" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="16" font-weight="normal" fill="#1f2933" text-anchor="start">Assimp → GLB, glTF, OBJ, FBX,</text>
+<text x="88" y="803" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="16" font-weight="normal" fill="#1f2933" text-anchor="start">STL, PLY, DAE, 3MF (background</text>
+<text x="88" y="826" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="16" font-weight="normal" fill="#1f2933" text-anchor="start">thread)</text>
+<rect x="400" y="715" width="310" height="135" rx="12" fill="#ffffff" stroke="#3b6fd8" stroke-width="2"/>
+<text x="418" y="747" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="20" font-weight="bold" fill="#1f2933" text-anchor="start">BlenderLink</text>
+<text x="418" y="780" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="16" font-weight="normal" fill="#1f2933" text-anchor="start">“Send to Blender”: sends model</text>
+<text x="418" y="803" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="16" font-weight="normal" fill="#1f2933" text-anchor="start">ids only, never files or paths</text>
+<rect x="830" y="190" width="800" height="195" rx="12" fill="#ffffff" stroke="#2f9461" stroke-width="2"/>
+<text x="848" y="222" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="20" font-weight="bold" fill="#1f2933" text-anchor="start">HTTP routes  (main.py)</text>
+<text x="850" y="260" font-family="Menlo, Monaco, monospace" font-size="16" font-weight="normal" fill="#1f2933" text-anchor="start">/models  CRUD</text>
+<text x="850" y="285" font-family="Menlo, Monaco, monospace" font-size="16" font-weight="normal" fill="#1f2933" text-anchor="start">/models/{id}/files  upload</text>
+<text x="850" y="310" font-family="Menlo, Monaco, monospace" font-size="16" font-weight="normal" fill="#1f2933" text-anchor="start">/files/{id}  download / delete</text>
+<text x="850" y="335" font-family="Menlo, Monaco, monospace" font-size="16" font-weight="normal" fill="#1f2933" text-anchor="start">/categories</text>
+<text x="850" y="360" font-family="Menlo, Monaco, monospace" font-size="16" font-weight="normal" fill="#1f2933" text-anchor="start">/health</text>
+<text x="1240" y="260" font-family="Menlo, Monaco, monospace" font-size="16" font-weight="normal" fill="#1f2933" text-anchor="start">/settings/api-key  get / put / delete</text>
+<text x="1240" y="285" font-family="Menlo, Monaco, monospace" font-size="16" font-weight="normal" fill="#d27a1e" text-anchor="start">/agent/command</text>
+<text x="1240" y="310" font-family="Menlo, Monaco, monospace" font-size="16" font-weight="normal" fill="#d27a1e" text-anchor="start">/agent/sketch</text>
+<text x="1240" y="335" font-family="Menlo, Monaco, monospace" font-size="16" font-weight="normal" fill="#1f2933" text-anchor="start">/sketch/describe</text>
+<rect x="830" y="415" width="390" height="150" rx="12" fill="#ffffff" stroke="#2f9461" stroke-width="2"/>
+<text x="848" y="447" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="20" font-weight="bold" fill="#1f2933" text-anchor="start">guardrails.py · sketch.py</text>
+<text x="848" y="479" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#2f9461" text-anchor="start">•</text>
+<text x="864" y="479" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15" font-weight="normal" fill="#1f2933" text-anchor="start">Keep the agent to closet commands</text>
+<text x="848" y="501" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#2f9461" text-anchor="start">•</text>
+<text x="864" y="501" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15" font-weight="normal" fill="#1f2933" text-anchor="start">Turn sketch strokes into garment JSON</text>
+<text x="864" y="523" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15" font-weight="normal" fill="#1f2933" text-anchor="start">(color, body region, shape), with no LLM</text>
+<rect x="1240" y="415" width="390" height="150" rx="12" fill="#ffffff" stroke="#2f9461" stroke-width="2"/>
+<text x="1258" y="447" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="20" font-weight="bold" fill="#1f2933" text-anchor="start">LLM_py/agent.py</text>
+<text x="1258" y="480" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="16" font-weight="normal" fill="#1f2933" text-anchor="start">Closet agent: catalog → LLM → checked list</text>
+<text x="1258" y="503" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="16" font-weight="normal" fill="#1f2933" text-anchor="start">of model ids to show / add / remove</text>
+<rect x="830" y="595" width="390" height="115" rx="12" fill="#ffffff" stroke="#2f9461" stroke-width="2"/>
+<text x="848" y="627" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="20" font-weight="bold" fill="#1f2933" text-anchor="start">API_Encyption.py</text>
+<text x="848" y="659" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15" font-weight="normal" fill="#1f2933" text-anchor="start">OpenRouter key encrypted (AES-GCM); master</text>
+<text x="848" y="681" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15" font-weight="normal" fill="#1f2933" text-anchor="start">key in macOS Keychain</text>
+<rect x="830" y="730" width="390" height="120" rx="12" fill="#ffffff" stroke="#2f9461" stroke-width="2"/>
+<text x="848" y="762" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="20" font-weight="bold" fill="#1f2933" text-anchor="start">schemas.py</text>
+<text x="848" y="794" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15" font-weight="normal" fill="#1f2933" text-anchor="start">Pydantic models: AgentCatalog,</text>
+<text x="848" y="816" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15" font-weight="normal" fill="#1f2933" text-anchor="start">AgentDecision, AgentResponse,</text>
+<text x="848" y="838" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15" font-weight="normal" fill="#1f2933" text-anchor="start">SketchDescription</text>
+<rect x="1240" y="595" width="390" height="255" rx="12" fill="#ffffff" stroke="#2f9461" stroke-width="2"/>
+<text x="1258" y="627" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="20" font-weight="bold" fill="#1f2933" text-anchor="start">database.py</text>
+<text x="1258" y="659" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#2f9461" text-anchor="start">•</text>
+<text x="1274" y="659" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15" font-weight="normal" fill="#1f2933" text-anchor="start">psycopg connection pools</text>
+<text x="1258" y="681" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#2f9461" text-anchor="start">•</text>
+<text x="1274" y="681" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15" font-weight="normal" fill="#1f2933" text-anchor="start">App role: read / write</text>
+<text x="1258" y="703" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#2f9461" text-anchor="start">•</text>
+<text x="1274" y="703" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15" font-weight="normal" fill="#1f2933" text-anchor="start">llm_reader role: read-only, used to build</text>
+<text x="1274" y="725" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15" font-weight="normal" fill="#1f2933" text-anchor="start">the agent's catalog</text>
+<text x="1258" y="747" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#2f9461" text-anchor="start">•</text>
+<text x="1274" y="747" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15" font-weight="normal" fill="#1f2933" text-anchor="start">Model files stored as Postgres large</text>
+<text x="1274" y="769" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15" font-weight="normal" fill="#1f2933" text-anchor="start">objects</text>
+<rect x="1750" y="190" width="580" height="195" rx="12" fill="#ffffff" stroke="#d27a1e" stroke-width="2"/>
+<text x="1768" y="222" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="20" font-weight="bold" fill="#1f2933" text-anchor="start">Blender + Asset Library add-on</text>
+<text x="1768" y="255" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="16" font-weight="normal" fill="#1f2933" text-anchor="start">Add-on runs a local server on 127.0.0.1:8766</text>
+<text x="1768" y="278" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#d27a1e" text-anchor="start">•</text>
+<text x="1784" y="278" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="16" font-weight="normal" fill="#1f2933" text-anchor="start">GET /ping · POST /import {character_id, item_ids}</text>
+<text x="1768" y="301" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#d27a1e" text-anchor="start">•</text>
+<text x="1784" y="301" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="16" font-weight="normal" fill="#1f2933" text-anchor="start">Downloads files from the backend, imports on Blender's main</text>
+<text x="1784" y="324" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="16" font-weight="normal" fill="#1f2933" text-anchor="start">thread</text>
+<rect x="1750" y="415" width="580" height="185" rx="12" fill="#ffffff" stroke="#d27a1e" stroke-width="2"/>
+<text x="1768" y="447" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="20" font-weight="bold" fill="#1f2933" text-anchor="start">OpenRouter API</text>
+<text x="1768" y="471" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15" font-weight="normal" fill="#d27a1e" text-anchor="start" font-style="italic">HTTPS · the only call that leaves the machine</text>
+<text x="1768" y="504" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="16" font-weight="normal" fill="#1f2933" text-anchor="start">Model: openai/gpt-6-luna (reasoning effort: low)</text>
+<text x="1768" y="527" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#d27a1e" text-anchor="start">•</text>
+<text x="1784" y="527" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="16" font-weight="normal" fill="#1f2933" text-anchor="start">Strict JSON-schema output</text>
+<text x="1768" y="550" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#d27a1e" text-anchor="start">•</text>
+<text x="1784" y="550" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="16" font-weight="normal" fill="#1f2933" text-anchor="start">Routed only to providers that support the schema</text>
+<rect x="1750" y="630" width="580" height="220" rx="12" fill="#ffffff" stroke="#d27a1e" stroke-width="2"/>
+<text x="1768" y="662" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="20" font-weight="bold" fill="#1f2933" text-anchor="start">PostgreSQL  (AssetLibrary database)</text>
+<text x="1768" y="695" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#d27a1e" text-anchor="start">•</text>
+<text x="1784" y="695" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="16" font-weight="normal" fill="#1f2933" text-anchor="start">models: name, description, category, parent character</text>
+<text x="1768" y="718" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#d27a1e" text-anchor="start">•</text>
+<text x="1784" y="718" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="16" font-weight="normal" fill="#1f2933" text-anchor="start">categories</text>
+<text x="1768" y="741" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#d27a1e" text-anchor="start">•</text>
+<text x="1784" y="741" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="16" font-weight="normal" fill="#1f2933" text-anchor="start">model_files → large objects (geometry + textures)</text>
+<path d="M 555 365 L 555 395" fill="none" stroke="#3b6fd8" stroke-width="2.6" marker-end="url(#arrow)"/>
+<path d="M 225 365 L 225 395" fill="none" stroke="#3b6fd8" stroke-width="2.6" marker-end="url(#arrow)"/>
+<path d="M 710 440 L 770 440 L 770 300 L 830 300" fill="none" stroke="#1f2933" stroke-width="2.6" marker-end="url(#arrow)" marker-start="url(#arrowStart)"/>
+<text x="770" y="470" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="none" stroke="#ffffff" stroke-width="6" stroke-linejoin="round" text-anchor="middle">HTTP / JSON</text>
+<text x="770" y="470" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#1f2933" text-anchor="middle">HTTP / JSON</text>
+<path d="M 1435 385 L 1435 415" fill="none" stroke="#2f9461" stroke-width="2.6" marker-end="url(#arrow)"/>
+<path d="M 1240 490 L 1220 490" fill="none" stroke="#2f9461" stroke-width="2.6" marker-end="url(#arrow)"/>
+<path d="M 1435 565 L 1435 595" fill="none" stroke="#2f9461" stroke-width="2.6" marker-end="url(#arrow)"/>
+<path d="M 1630 500 L 1750 500" fill="none" stroke="#d27a1e" stroke-width="2.6" marker-end="url(#arrow)" marker-start="url(#arrowStart)"/>
+<text x="1690" y="490" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="none" stroke="#ffffff" stroke-width="6" stroke-linejoin="round" text-anchor="middle">chat/completions</text>
+<text x="1690" y="490" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#d27a1e" text-anchor="middle">chat/completions</text>
+<path d="M 1630 740 L 1750 740" fill="none" stroke="#d27a1e" stroke-width="2.6" marker-end="url(#arrow)" marker-start="url(#arrowStart)"/>
+<text x="1690" y="730" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="none" stroke="#ffffff" stroke-width="6" stroke-linejoin="round" text-anchor="middle">SQL</text>
+<text x="1690" y="730" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#d27a1e" text-anchor="middle">SQL</text>
+<path d="M 1750 300 L 1630 300" fill="none" stroke="#d27a1e" stroke-width="2.6" stroke-dasharray="9 7" marker-end="url(#arrow)"/>
+<text x="1690" y="290" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="none" stroke="#ffffff" stroke-width="6" stroke-linejoin="round" text-anchor="middle">GET /files/{id}</text>
+<text x="1690" y="290" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#d27a1e" text-anchor="middle">GET /files/{id}</text>
+<path d="M 555 850 L 555 895 L 2385 895 L 2385 290 L 2330 290" fill="none" stroke="#d27a1e" stroke-width="2.6" marker-end="url(#arrow)"/>
+<text x="1480" y="885" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="none" stroke="#ffffff" stroke-width="6" stroke-linejoin="round" text-anchor="middle">POST /import: model ids → 127.0.0.1:8766</text>
+<text x="1480" y="885" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#d27a1e" text-anchor="middle">POST /import: model ids → 127.0.0.1:8766</text>
+<rect x="40" y="925" width="2320" height="625" rx="18" fill="#f5f3ff" stroke="#6d4fd6" stroke-width="2" stroke-dasharray="0"/>
+<text x="64" y="963" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="22" font-weight="bold" fill="#6d4fd6" text-anchor="start">AI closet agent pipeline: “put on the red striped shirt and send it to Blender”</text>
+<rect x="40" y="990" width="290" height="265" rx="12" fill="#ffffff" stroke="#6d4fd6" stroke-width="2"/>
+<text x="58" y="1022" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="20" font-weight="bold" fill="#1f2933" text-anchor="start">1  Input</text>
+<text x="58" y="1054" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#6d4fd6" text-anchor="start">•</text>
+<text x="74" y="1054" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15" font-weight="normal" fill="#1f2933" text-anchor="start">ChatPanel text, or</text>
+<text x="74" y="1076" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15" font-weight="normal" fill="#1f2933" text-anchor="start">AnnotationLayer strokes</text>
+<text x="58" y="1098" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#6d4fd6" text-anchor="start">•</text>
+<text x="74" y="1098" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15" font-weight="normal" fill="#1f2933" text-anchor="start">BackendClient POSTs message,</text>
+<text x="74" y="1120" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15" font-weight="normal" fill="#1f2933" text-anchor="start">character_id, selected_ids to</text>
+<text x="74" y="1142" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15" font-weight="normal" fill="#1f2933" text-anchor="start">/agent/command</text>
+<path d="M 330 1122.5 L 378 1122.5" fill="none" stroke="#6d4fd6" stroke-width="2.6" marker-end="url(#arrow)"/>
+<rect x="378" y="990" width="290" height="265" rx="12" fill="#ffffff" stroke="#6d4fd6" stroke-width="2"/>
+<text x="396" y="1022" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="20" font-weight="bold" fill="#1f2933" text-anchor="start">2  Guardrail check</text>
+<text x="396" y="1046" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#6d4fd6" text-anchor="start" font-style="italic">guardrails.check_request()</text>
+<text x="396" y="1078" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#6d4fd6" text-anchor="start">•</text>
+<text x="412" y="1078" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15" font-weight="normal" fill="#1f2933" text-anchor="start">Refuses off-topic requests:</text>
+<text x="412" y="1100" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15" font-weight="normal" fill="#1f2933" text-anchor="start">weather, account, API keys,</text>
+<text x="412" y="1122" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15" font-weight="normal" fill="#1f2933" text-anchor="start">the AI itself, prompt</text>
+<text x="412" y="1144" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15" font-weight="normal" fill="#1f2933" text-anchor="start">injection</text>
+<text x="396" y="1166" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#6d4fd6" text-anchor="start">•</text>
+<text x="412" y="1166" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15" font-weight="normal" fill="#1f2933" text-anchor="start">A plain “send to Blender” is</text>
+<text x="412" y="1188" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15" font-weight="normal" fill="#1f2933" text-anchor="start">answered here, with no LLM</text>
+<text x="412" y="1210" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15" font-weight="normal" fill="#1f2933" text-anchor="start">call</text>
+<path d="M 668 1122.5 L 716 1122.5" fill="none" stroke="#6d4fd6" stroke-width="2.6" marker-end="url(#arrow)"/>
+<rect x="716" y="990" width="290" height="265" rx="12" fill="#ffffff" stroke="#6d4fd6" stroke-width="2"/>
+<text x="734" y="1022" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="20" font-weight="bold" fill="#1f2933" text-anchor="start">3  Load API key</text>
+<text x="734" y="1046" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#6d4fd6" text-anchor="start" font-style="italic">API_Encyption.load_api_key()</text>
+<text x="734" y="1078" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#6d4fd6" text-anchor="start">•</text>
+<text x="750" y="1078" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15" font-weight="normal" fill="#1f2933" text-anchor="start">AES-GCM decrypt; master key</text>
+<text x="750" y="1100" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15" font-weight="normal" fill="#1f2933" text-anchor="start">from Keychain</text>
+<text x="734" y="1122" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#6d4fd6" text-anchor="start">•</text>
+<text x="750" y="1122" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15" font-weight="normal" fill="#1f2933" text-anchor="start">Missing key → “Add your</text>
+<text x="750" y="1144" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15" font-weight="normal" fill="#1f2933" text-anchor="start">OpenRouter key in Settings”</text>
+<path d="M 1006 1122.5 L 1054 1122.5" fill="none" stroke="#6d4fd6" stroke-width="2.6" marker-end="url(#arrow)"/>
+<rect x="1054" y="990" width="290" height="265" rx="12" fill="#ffffff" stroke="#6d4fd6" stroke-width="2"/>
+<text x="1072" y="1022" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="20" font-weight="bold" fill="#1f2933" text-anchor="start">4  Build catalog</text>
+<text x="1072" y="1046" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#6d4fd6" text-anchor="start" font-style="italic">build_catalog() as llm_reader</text>
+<text x="1072" y="1078" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#6d4fd6" text-anchor="start">•</text>
+<text x="1088" y="1078" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15" font-weight="normal" fill="#1f2933" text-anchor="start">The character's clothes plus</text>
+<text x="1088" y="1100" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15" font-weight="normal" fill="#1f2933" text-anchor="start">clothes for All: name,</text>
+<text x="1088" y="1122" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15" font-weight="normal" fill="#1f2933" text-anchor="start">description, category, file</text>
+<text x="1088" y="1144" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15" font-weight="normal" fill="#1f2933" text-anchor="start">names, currently_selected</text>
+<text x="1072" y="1166" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#6d4fd6" text-anchor="start">•</text>
+<text x="1088" y="1166" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15" font-weight="normal" fill="#1f2933" text-anchor="start">→ AgentCatalog JSON</text>
+<path d="M 1344 1122.5 L 1392 1122.5" fill="none" stroke="#6d4fd6" stroke-width="2.6" marker-end="url(#arrow)"/>
+<rect x="1392" y="990" width="290" height="265" rx="12" fill="#fff5ea" stroke="#d27a1e" stroke-width="3.5"/>
+<text x="1410" y="1022" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="20" font-weight="bold" fill="#1f2933" text-anchor="start">5  LLM call</text>
+<text x="1410" y="1046" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#d27a1e" text-anchor="start" font-style="italic">OpenRouter · gpt-6-luna</text>
+<text x="1410" y="1078" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#d27a1e" text-anchor="start">•</text>
+<text x="1426" y="1078" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15" font-weight="normal" fill="#1f2933" text-anchor="start">System prompt (rules + scope)</text>
+<text x="1426" y="1100" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15" font-weight="normal" fill="#1f2933" text-anchor="start">+ catalog JSON + request</text>
+<text x="1410" y="1122" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#d27a1e" text-anchor="start">•</text>
+<text x="1426" y="1122" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15" font-weight="normal" fill="#1f2933" text-anchor="start">response_format: strict</text>
+<text x="1426" y="1144" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15" font-weight="normal" fill="#1f2933" text-anchor="start">json_schema</text>
+<text x="1410" y="1166" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#d27a1e" text-anchor="start">•</text>
+<text x="1426" y="1166" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15" font-weight="normal" fill="#1f2933" text-anchor="start">→ AgentDecision</text>
+<path d="M 1682 1122.5 L 1730 1122.5" fill="none" stroke="#6d4fd6" stroke-width="2.6" marker-end="url(#arrow)"/>
+<rect x="1730" y="990" width="290" height="265" rx="12" fill="#ffffff" stroke="#6d4fd6" stroke-width="2"/>
+<text x="1748" y="1022" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="20" font-weight="bold" fill="#1f2933" text-anchor="start">6  Validate</text>
+<text x="1748" y="1046" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#6d4fd6" text-anchor="start" font-style="italic">_checked() + guardrails.check_reply()</text>
+<text x="1748" y="1078" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#6d4fd6" text-anchor="start">•</text>
+<text x="1764" y="1078" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15" font-weight="normal" fill="#1f2933" text-anchor="start">Parse with Pydantic; drop ids</text>
+<text x="1764" y="1100" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15" font-weight="normal" fill="#1f2933" text-anchor="start">not in the catalog</text>
+<text x="1748" y="1122" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#6d4fd6" text-anchor="start">•</text>
+<text x="1764" y="1122" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15" font-weight="normal" fill="#1f2933" text-anchor="start">“remove” only items currently</text>
+<text x="1764" y="1144" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15" font-weight="normal" fill="#1f2933" text-anchor="start">selected</text>
+<text x="1748" y="1166" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#6d4fd6" text-anchor="start">•</text>
+<text x="1764" y="1166" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15" font-weight="normal" fill="#1f2933" text-anchor="start">off_topic → fixed refusal</text>
+<path d="M 2020 1122.5 L 2068 1122.5" fill="none" stroke="#6d4fd6" stroke-width="2.6" marker-end="url(#arrow)"/>
+<rect x="2068" y="990" width="290" height="265" rx="12" fill="#ffffff" stroke="#6d4fd6" stroke-width="2"/>
+<text x="2086" y="1022" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="20" font-weight="bold" fill="#1f2933" text-anchor="start">7  Apply in app</text>
+<text x="2086" y="1046" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#6d4fd6" text-anchor="start" font-style="italic">AgentResponse</text>
+<text x="2086" y="1078" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#6d4fd6" text-anchor="start">•</text>
+<text x="2102" y="1078" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15" font-weight="normal" fill="#1f2933" text-anchor="start">action: show | add | remove |</text>
+<text x="2102" y="1100" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15" font-weight="normal" fill="#1f2933" text-anchor="start">none, plus model_ids, reply,</text>
+<text x="2102" y="1122" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15" font-weight="normal" fill="#1f2933" text-anchor="start">send_to_blender</text>
+<text x="2086" y="1144" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#6d4fd6" text-anchor="start">•</text>
+<text x="2102" y="1144" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15" font-weight="normal" fill="#1f2933" text-anchor="start">Closet updates; viewport</text>
+<text x="2102" y="1166" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15" font-weight="normal" fill="#1f2933" text-anchor="start">re-renders</text>
+<text x="2086" y="1188" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#6d4fd6" text-anchor="start">•</text>
+<text x="2102" y="1188" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15" font-weight="normal" fill="#1f2933" text-anchor="start">send_to_blender → BlenderLink</text>
+<rect x="378" y="1300" width="290" height="220" rx="12" fill="#ffffff" stroke="#6d4fd6" stroke-width="2"/>
+<text x="396" y="1332" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="20" font-weight="bold" fill="#1f2933" text-anchor="start">Sketch path</text>
+<text x="396" y="1356" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#6d4fd6" text-anchor="start" font-style="italic">instead of step 2</text>
+<text x="396" y="1388" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15" font-weight="normal" fill="#1f2933" text-anchor="start">/agent/sketch →</text>
+<text x="396" y="1410" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15" font-weight="normal" fill="#1f2933" text-anchor="start">sketch.describe(): strokes →</text>
+<text x="396" y="1432" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15" font-weight="normal" fill="#1f2933" text-anchor="start">garments (color, region, shape)</text>
+<text x="396" y="1454" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15" font-weight="normal" fill="#1f2933" text-anchor="start">as JSON, no LLM</text>
+<path d="M 185.0 1255 L 185.0 1410 L 378 1410" fill="none" stroke="#6d4fd6" stroke-width="2.6" marker-end="url(#arrow)"/>
+<path d="M 668 1410 L 861.0 1410 L 861.0 1255" fill="none" stroke="#6d4fd6" stroke-width="2.6" marker-end="url(#arrow)"/>
+<rect x="1054" y="1300" width="1304" height="220" rx="12" fill="#ffffff" stroke="#6d4fd6" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="1072" y="1340" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="20" font-weight="bold" fill="#1f2933" text-anchor="start">Safety by design</text>
+<text x="1072" y="1375" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#6d4fd6" text-anchor="start">•</text>
+<text x="1090" y="1375" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="16" font-weight="normal" fill="#1f2933" text-anchor="start">Backend binds to 127.0.0.1 only; the API key is encrypted at rest and never sent to the Qt app.</text>
+<text x="1072" y="1405" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#6d4fd6" text-anchor="start">•</text>
+<text x="1090" y="1405" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="16" font-weight="normal" fill="#1f2933" text-anchor="start">The LLM sees a read-only catalog (llm_reader role) and returns ids only; every id is checked against the catalog, so it cannot invent or change data.</text>
+<text x="1072" y="1435" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#6d4fd6" text-anchor="start">•</text>
+<text x="1090" y="1435" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="16" font-weight="normal" fill="#1f2933" text-anchor="start">Off-topic requests are refused twice: before the model is called and again after it answers.</text>
+</svg>

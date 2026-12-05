@@ -1,0 +1,15 @@
+{
+    "formatRevision": 1,
+    "modules": [
+        {
+            "moduleFiles": [
+                {
+                    "entries": [
+                    ],
+                    "filePath": "/Users/hannahlowery/CodingProjects/3DAssetLibrary/QT/AppTheme.qml"
+                }
+            ],
+            "moduleId": "QT(appQT)"
+        }
+    ]
+}

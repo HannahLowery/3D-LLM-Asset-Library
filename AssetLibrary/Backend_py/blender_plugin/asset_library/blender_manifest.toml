@@ -1,0 +1,18 @@
+schema_version = "1.0.0"
+
+id = "asset_library"
+version = "1.0.0"
+name = "Asset Library"
+tagline = "Dress characters from your Asset Library closet and import them"
+maintainer = "Asset Library"
+type = "add-on"
+
+tags = ["Import-Export", "3D View"]
+
+blender_version_min = "4.2.0"
+
+license = ["SPDX:GPL-3.0-or-later"]
+
+[permissions]
+network = "Download models from Asset Library and talk to its app"
+files = "Cache downloaded models and import them"
