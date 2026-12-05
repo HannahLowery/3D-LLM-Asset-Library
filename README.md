@@ -3,7 +3,7 @@
 
 A desktop app for organizing 3D characters and their clothing, then dressing them in a live 3D viewport. You can browse a closet of models, put clothes on a character by typing a request ("put on the red striped shirt") or by sketching on the character, export the outfit to common 3D formats, and send it straight into Blender.
 
-![Architecture](docs/architecture.png)
+![Architecture](docs/diagram-2.png)
 
 ## Features
 
