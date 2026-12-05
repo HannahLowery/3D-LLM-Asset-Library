@@ -14,3 +14,10 @@ __pycache__/
 # Secrets (also ignored in Backend_py/.gitignore)
 .env
 .secrets/
+.secrets
+*.secrets
+.secrets*
+.env.*
+*.env.*
+.venv.*
+*.venv.*
