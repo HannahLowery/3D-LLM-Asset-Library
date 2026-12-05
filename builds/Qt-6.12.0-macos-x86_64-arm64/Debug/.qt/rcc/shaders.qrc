@@ -1,9 +1,0 @@
-<RCC>
-  <qresource prefix="/shaders">
-    <file alias="default.vert">/Users/hannahlowery/CodingProjects/3DAssetLibrary/AssetLibrary/Resources/Shaders/default.vert</file>
-    <file alias="default.frag">/Users/hannahlowery/CodingProjects/3DAssetLibrary/AssetLibrary/Resources/Shaders/default.frag</file>
-    <file alias="light.vert">/Users/hannahlowery/CodingProjects/3DAssetLibrary/AssetLibrary/Resources/Shaders/light.vert</file>
-    <file alias="light.frag">/Users/hannahlowery/CodingProjects/3DAssetLibrary/AssetLibrary/Resources/Shaders/light.frag</file>
-  </qresource>
-</RCC>
-

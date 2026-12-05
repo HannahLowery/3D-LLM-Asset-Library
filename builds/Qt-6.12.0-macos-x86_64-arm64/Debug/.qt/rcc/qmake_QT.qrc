@@ -1,6 +1,0 @@
-<RCC>
-  <qresource prefix="/qt/qml/QT">
-    <file alias="qmldir">/Users/hannahlowery/CodingProjects/3DAssetLibrary/builds/Qt-6.12.0-macos-x86_64-arm64/Debug/QT/qmldir</file>
-  </qresource>
-</RCC>
-

@@ -1,5 +1,0 @@
-set(__QT_DEPLOY_TARGETS "AssetEngine;appQT")
-set(__QT_DEPLOY_TARGET_AssetEngine_FILE /Users/hannahlowery/CodingProjects/3DAssetLibrary/builds/Qt-6.12.0-macos-x86_64-arm64/Debug/AssetEngine/libAssetEngine.a)
-set(__QT_DEPLOY_TARGET_AssetEngine_TYPE STATIC_LIBRARY)
-set(__QT_DEPLOY_TARGET_appQT_FILE /Users/hannahlowery/CodingProjects/3DAssetLibrary/builds/Qt-6.12.0-macos-x86_64-arm64/Debug/appQT.app/Contents/MacOS/appQT)
-set(__QT_DEPLOY_TARGET_appQT_TYPE EXECUTABLE)

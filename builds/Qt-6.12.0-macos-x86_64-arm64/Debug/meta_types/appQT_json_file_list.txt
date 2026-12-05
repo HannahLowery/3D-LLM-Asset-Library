@@ -1,6 +1,0 @@
-/Users/hannahlowery/CodingProjects/3DAssetLibrary/builds/Qt-6.12.0-macos-x86_64-arm64/Debug/appQT_autogen/include/../UVLADIE3JM/moc_AssetStore.cpp.json
-/Users/hannahlowery/CodingProjects/3DAssetLibrary/builds/Qt-6.12.0-macos-x86_64-arm64/Debug/appQT_autogen/include/../UVLADIE3JM/moc_BackendClient.cpp.json
-/Users/hannahlowery/CodingProjects/3DAssetLibrary/builds/Qt-6.12.0-macos-x86_64-arm64/Debug/appQT_autogen/include/../UVLADIE3JM/moc_BlenderLink.cpp.json
-/Users/hannahlowery/CodingProjects/3DAssetLibrary/builds/Qt-6.12.0-macos-x86_64-arm64/Debug/appQT_autogen/include/../UVLADIE3JM/moc_ModelExporter.cpp.json
-/Users/hannahlowery/CodingProjects/3DAssetLibrary/builds/Qt-6.12.0-macos-x86_64-arm64/Debug/appQT_autogen/include/../UVLADIE3JM/moc_ViewportItem.cpp.json
-/Users/hannahlowery/CodingProjects/3DAssetLibrary/builds/Qt-6.12.0-macos-x86_64-arm64/Debug/appQT_autogen/include/../UVLADIE3JM/moc_WindowControls.cpp.json
